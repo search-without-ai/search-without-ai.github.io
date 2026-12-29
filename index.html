@@ -4,7 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Google (no-AI)</title>
-  <link rel="search" type="application/opensearchdescription+xml" title="Google (-ai)" href="/opensearch.xml">
+  <link rel="search"
+  type="application/opensearchdescription+xml"
+  title="Google (-ai)"
+  href="data:application/opensearchdescription+xml;charset=utf-8,%3COpenSearchDescription%20xmlns%3D%22http%3A%2F%2Fa9.com%2F-%2Fspec%2Fopensearch%2F1.1%2F%22%3E%3CShortName%3EGoogle%20(-ai)%3C%2FShortName%3E%3CDescription%3EOld-school%20Google%20search%20without%20Gemini%3C%2FDescription%3E%3CInputEncoding%3EUTF-8%3C%2FInputEncoding%3E%3CUrl%20type%3D%22text%2Fhtml%22%20template%3D%22https%3A%2F%2Fwww.google.com%2Fsearch%22%3E%3CParam%20name%3D%22q%22%20value%3D%22%7BsearchTerms%7D%20-ai%22%2F%3E%3C%2FUrl%3E%3C%2FOpenSearchDescription%3E">
   <script>
     const q = new URLSearchParams(location.search).get("q");
     if (q) location.replace("https://www.google.com/search?q="
