@@ -2,6 +2,10 @@
 <OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
   <ShortName>Google (-ai)</ShortName>
   <Description>Old-school Google search without Gemini</Description>
-  <Url type="text/html"
-   template="https://www.google.com/search?q={searchTerms}+-ai"/>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Image width="16" height="16" type="image/x-icon">https://www.google.com/favicon.ico</Image>
+  <Url type="text/html" template="https://www.google.com/search">
+    <Param name="q" value="{searchTerms} -ai"/>
+  </Url>
+  <Url type="application/opensearchdescription+xml" rel="self" template="https://search-without-ai.github.io/opensearch.xml"/>
 </OpenSearchDescription>
