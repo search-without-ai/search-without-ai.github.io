@@ -4,11 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Google (no-AI)</title>
-  <link href="/opensearch.xml" rel="search" type="application/opensearchdescription+xml" title="Google (-ai)">
-  <link rel="canonical" href="https://search-without-ai.github.io/">
-  <link rel="icon" href="https://www.google.com/favicon.ico">
+  <script>
+    const q = new URLSearchParams(location.search).get("q");
+    if (q) location.replace("https://www.google.com/search?q="
+      + encodeURIComponent(q + " -ai"));
+  </script>
 </head>
 <body>
-  <p>If I wanted an LLM summary I would use an LLM</p>
+  <form action="/" method="get">
+    <input type="search" name="q" placeholder="Search">
+    <button>Search</button>
+  </form>
 </body>
 </html>
